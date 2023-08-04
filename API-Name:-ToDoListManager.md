@@ -53,6 +53,8 @@ public class Main {
 }
 ```
 
-This example demonstrates the basic functionality of your ToDoListManager API. You can extend and enhance it further, add error handling, persistence (using a database or file storage), and create a simple user interface (such as a command-line interface or a basic web application) to interact with the API.
+Phase 1: This example demonstrates the basic functionality of your ToDoListManager API. 
 
-Building this simple API will not only provide you with hands-on experience but also demonstrate your ability to design and implement software systems using Java. Make sure to document your API's classes, methods, and usage examples on your resume to showcase your skills effectively.
+Phase 2: You can extend and enhance it further, add error handling, persistence (using a database or file storage)
+
+Phase 3: Create a simple user interface (such as a command-line interface or a basic web application) to interact with the API.
